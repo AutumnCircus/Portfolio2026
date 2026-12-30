@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Harvey M. Esmabe – Portfolio</title>
+<meta name="description" content="Portfolio of Harvey M. Esmabe, game developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("is-loading");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="grid"></div>
+  <div class="ld-top">
+    <p class="mic">Initializing portfolio</p>
+    <p class="mic">Please stand by</p>
+  </div>
+  <div class="ld-mid">
+    <p class="ld-name">Harvey<br>Esmabe</p>
+    <p class="ld-role mic">Game developer</p>
+  </div>
+  <div class="ld-bot">
+    <p class="ld-count"><span id="ldNum">0</span><small>%</small></p>
+    <p class="ld-status" id="ldStatus">Loading assets</p>
+  </div>
+  <div class="ld-bar"><i id="ldFill"></i></div>
+  <div class="ld-wipe"><p class="mic mic-dark">Access granted</p></div>
+</div>
+
+
+<header class="hero" id="top">
+  <svg class="contours" id="c1" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <div class="grid" aria-hidden="true"></div>
+
+  <div class="hero-top">
+    <p class="mic">Access authority verified</p>
+    <p class="mic">Welcome back, visitor</p>
+  </div>
+
+  <div class="hero-mid">
+    <h1 class="big"><span>Harvey M.</span> <br> <span>Esmabe</span></h1>
+    <p class="sub">Game developer</p>
+    <i class="slash s1" aria-hidden="true"></i>
+    <i class="slash s2" aria-hidden="true"></i>
+    <i class="slash s3" aria-hidden="true"></i>
+  </div>
+
+  <div class="hero-bot">
+    <nav class="nav" aria-label="Sections">
+      <a href="#background">Background</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#jams">Game jams</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="mic mic-dark">- Harvey M. Esmabe portfolio -</p>
+  </div>
+</header>
+
+<main>
+  <svg class="contours" id="c3" viewBox="0 0 1600 3200" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
+  <div class="grid" aria-hidden="true"></div>
+
+  <section id="background">
+    <div class="wrap">
+      <h2>Background</h2>
+      <p>I’m a game developer graduating in 2027 with a Bachelor of Science in Entertainment and Multimedia Computing (BSEMC) from BISCAST, based in Naga City, Philippines. I’m looking for a junior role where I can keep learning while building real games.</p>
+      <p>During my studies I’ve worked on several game projects, both on my own and with classmates. Along the way I’ve learned how to plan a project, work through problems and see an idea through to something playable.</p>
+      <p>I enjoy making games and I’m always picking up something new. Outside of class I’m usually working on a personal project, playing something for inspiration, or out on a long walk.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><h3>Languages</h3><ul><li>C++</li><li>C#</li><li>JavaScript</li><li>HTML and CSS</li></ul></div>
+        <div><h3>Engines</h3><ul><li>Unity</li></ul></div>
+        <div><h3>Tools</h3><ul><li>VS Code</li><li>Blender</li><li>Maya</li><li>Krita</li><li>Aseprite</li></ul></div>
+        <div><h3>Fields</h3><ul><li>Gameplay programming</li><li>Game design</li><li>2D art</li><li>3D modeling</li><li>Rapid prototyping</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Featured projects</h2>
+      <!-- Copy a <div class="proj"> block for each project. Replace .thumb with an <img> for a screenshot. -->
+      <div class="proj">
+        <div class="thumb g1" aria-hidden="true">BKR</div>
+        <div><h3>Bangkarera</h3><p>Bangkarera is a 3D multiplayer PC boat-racing game built in Unity, inspired by Naga City’s Regatta sa Salog. Race traditional wooden baroto boats on the Naga River using rhythm-based paddling.</p><span class="tag">Capstone</span> <span class="tag">Programmer</span></div>
+      </div>
+      <div class="proj">
+        <div class="thumb g2" aria-hidden="true">STT</div>
+        <div><h3>Set the Table</h3><p>A table-setting game featuring different regional setup styles.</p><span class="tag">Commission</span> <span class="tag">MaxMax Studio</span> <span class="tag">Artist</span></div>
+      </div>
+      <div class="proj">
+        <div class="thumb g3" aria-hidden="true">PTU</div>
+        <div><h3>Pattern Up</h3><p>Pattern Up is a 2D casual puzzle game that trains attention, memory and reaction speed. Players guide a cheerful mascot on Pattern Island to restore the Pattern Beacon by solving visual patterns. The game is fun, accessible and designed for all ages.</p><span class="tag">Kiwi Company</span> <span class="tag">Programmer</span></div>
+      </div>
+      <div class="proj">
+        <div class="thumb g4" aria-hidden="true">BBB</div>
+        <div><h3>Bugbug Bilao</h3><p>A PvP game with a fun and competitive playstyle. Made in one day during our internal game jam at Bicol State College of Applied Sciences and Technology (BISCAST).</p><span class="tag">Midterm game jam 2025</span> <span class="tag">The Goat Group</span> <span class="tag">Programmer and concept</span></div>
+      </div>
+      <div class="proj">
+        <div class="thumb g1" aria-hidden="true">BGT</div>
+        <div><h3>Bagsak-Talim</h3><p>Bagsak-Talim is a high-speed 2D vertical action game for mobile where gravity drives the pace. Play as a warrior plummeting into an infinite abyss, dash-slicing through enemies on the way down to survive and keep your momentum alive.</p><span class="tag">Mobile game</span> <span class="tag">Class activity</span></div>
+      </div>
+      <div class="proj">
+        <div class="thumb g2" aria-hidden="true">TBF</div>
+        <div><h3>TagBis Flip</h3><p>An educational runner game about Bisaya and Tagalog words. Your character is drawn to the platform with the matching word.</p><span class="tag">Class activity</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="jams">
+    <div class="wrap">
+      <h2>Game jams</h2>
+      <div class="list">
+        <div><h3><a href="https://autumncircus.itch.io/gridlock" target="_blank" rel="noopener noreferrer">GRIDLOCK</a></h3><p>A minimalist arcade survival game where every point you score destroys the spot it’s on, turning the grid into a death maze.</p></div>
+        <div><h3><a href="https://autumncircus.itch.io/the-cake" target="_blank" rel="noopener noreferrer">Get The Cake</a></h3><p>A 2D micro-metroidvania.</p></div>
+        <div><h3><a href="https://autumncircus.itch.io/portable-brew" target="_blank" rel="noopener noreferrer">Porta-Ble Brew</a></h3><p>A fast-paced, single-screen arcade reflex game.</p></div>
+        <div><h3><a href="https://autumncircus.itch.io/vault-guardian" target="_blank" rel="noopener noreferrer">Vault Guardian</a></h3><p>A fast-paced 2D arcade game. You have 60 seconds to protect your loot from a swarm of greedy thieves.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Got a project?</h2>
+      <p>I’m taking on new clients. Tell me what you’re building.</p>
+      <a class="mail" href="mailto:harvey.esmabe@gmail.com">harvey.esmabe@gmail.com</a>
+      <div class="links">
+        <a href="https://github.com/AutumnCircus">GitHub</a>
+        <a href="https://autumncircus.itch.io">itch.io</a>
+        <!--<a href="https://linkedin.com/">LinkedIn</a>-->
+      </div>
+    </div>
+    <p class="mic mic-dark end">- Designed and built by Harvey M. Esmabe, 2026 -</p>
+  </section>
+</main>
+
+<button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+  <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+  <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+</button>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
